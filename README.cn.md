@@ -47,22 +47,22 @@ x install hyperfine
 
 ## 流行度
 
-- **Star**: 29,412 · **Fork**: 714 · **开放 issue**: 289 · **贡献者**: 124
+- **Star**: 29,424 · **Fork**: 712 · **开放 issue**: 289 · **贡献者**: 124
 
 ## 累计统计
 
-- **发布数**: 30 · **已合并 PR**: 543 · **开放 PR**: 46 · **已关闭 issue**: 250 · **开放 issue**: 39 · **提交数**: 1213
+- **发布数**: 30 · **已合并 PR**: 543 · **开放 PR**: 48 · **已关闭 issue**: 250 · **开放 issue**: 39 · **提交数**: 1213
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 15 | 1 | 2 | 0 |
-| last60d | 2026-10-01 | 4 | 60 | 33 | 2 | 4 | 12 |
-| 90d | 2026-09-01 | 4 | 62 | 34 | 3 | 5 | 142 |
-| last180d | 2026-06-03 | 4 | 66 | 39 | 4 | 6 | 144 |
-| 360d | 2025-12-05 | 4 | 71 | 41 | 8 | 10 | 152 |
-| last720d | 2024-12-10 | 5 | 94 | 45 | 20 | 16 | 233 |
+| 30d | 2026-11-01 | 0 | 0 | 15 | 1 | 2 | 0 |
+| last60d | 2026-10-02 | 4 | 47 | 35 | 2 | 4 | 12 |
+| 90d | 2026-09-02 | 4 | 62 | 36 | 3 | 5 | 142 |
+| last180d | 2026-06-04 | 4 | 66 | 41 | 4 | 6 | 144 |
+| 360d | 2025-12-06 | 4 | 71 | 43 | 8 | 10 | 152 |
+| last720d | 2024-12-11 | 5 | 94 | 47 | 20 | 16 | 233 |
 
 ## Release 资产
 
@@ -90,24 +90,6 @@ x install hyperfine
 | [hyperfine_2.0.0_armhf.deb](https://github.com/sharkdp/hyperfine/releases/download/v2.0.0/hyperfine_2.0.0_armhf.deb) | 555.6 KiB | `runtime/deb/armhf` |
 | [hyperfine_2.0.0_i686.deb](https://github.com/sharkdp/hyperfine/releases/download/v2.0.0/hyperfine_2.0.0_i686.deb) | 604.5 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/hyperfine) 上共有 **152** 个发行版报告此项目。**44** 个 ✅ 已是最新上游版本，**95** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.0.0` | ✅ latest |
-| Debian 13 | `1.19.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.19.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.18.0` | ⚠️ outdated |
-| Arch | `2.0.0` | ✅ latest |
-| Homebrew | `2.0.0` | ✅ latest |
-| Fedora rawhide | `1.20.0` | ⚠️ outdated |
-| Nix unstable | `2.0.0` | ✅ latest |
-| Void | `1.20.0` | ⚠️ outdated |
-| Alpine edge | `2.0.0` | ✅ latest |
-| openSUSE Tumbleweed | `2.0.0` | ✅ latest |
-
 ## 改进这些数据
 
 hyperfine 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `hyperfine` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -117,4 +99,4 @@ hyperfine 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:50:40Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T18:23:04Z._
