@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 29,437 · **Forks**: 713 · **Open issues**: 289 · **Contributors**: 124
+- **Stars**: 29,456 · **Forks**: 697 · **Open issues**: 289 · **Contributors**: 124
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 0 | 13 | 1 | 1 | 0 |
-| last60d | 2026-10-04 | 4 | 44 | 33 | 2 | 4 | 12 |
-| 90d | 2026-09-04 | 4 | 62 | 35 | 3 | 5 | 142 |
-| last180d | 2026-06-06 | 4 | 66 | 40 | 4 | 6 | 144 |
-| 360d | 2025-12-08 | 4 | 71 | 42 | 8 | 10 | 152 |
-| last720d | 2024-12-13 | 5 | 94 | 46 | 20 | 16 | 233 |
+| 30d | 2026-11-04 | 0 | 0 | 10 | 1 | 1 | 0 |
+| last60d | 2026-10-05 | 4 | 15 | 33 | 2 | 4 | 12 |
+| 90d | 2026-09-05 | 4 | 62 | 35 | 3 | 5 | 142 |
+| last180d | 2026-06-07 | 4 | 66 | 40 | 4 | 6 | 144 |
+| 360d | 2025-12-09 | 4 | 71 | 42 | 8 | 10 | 152 |
+| last720d | 2024-12-14 | 5 | 94 | 46 | 20 | 16 | 233 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for hyperfine lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:03:44Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:08:58Z._
