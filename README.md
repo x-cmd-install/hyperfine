@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 29,478 · **Forks**: 697 · **Open issues**: 289 · **Contributors**: 124
+- **Stars**: 29,497 · **Forks**: 700 · **Open issues**: 290 · **Contributors**: 124
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 543 · **Open PRs**: 48 · **Closed issues**: 250 · **Open issues**: 39 · **Commits**: 1213
+- **Releases**: 30 · **Merged PRs**: 543 · **Open PRs**: 50 · **Closed issues**: 251 · **Open issues**: 39 · **Commits**: 1213
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 11 | 1 | 1 | 0 |
-| last60d | 2026-10-06 | 3 | 10 | 34 | 2 | 3 | 12 |
-| 90d | 2026-09-06 | 4 | 62 | 36 | 3 | 5 | 142 |
-| last180d | 2026-06-08 | 4 | 66 | 41 | 4 | 6 | 144 |
-| 360d | 2025-12-10 | 4 | 71 | 43 | 8 | 10 | 152 |
-| last720d | 2024-12-15 | 5 | 94 | 47 | 20 | 16 | 233 |
+| 30d | 2026-11-06 | 0 | 0 | 13 | 2 | 1 | 0 |
+| last60d | 2026-10-07 | 2 | 1 | 36 | 3 | 3 | 0 |
+| 90d | 2026-09-07 | 4 | 62 | 38 | 4 | 5 | 0 |
+| last180d | 2026-06-09 | 4 | 66 | 43 | 5 | 6 | 0 |
+| 360d | 2025-12-11 | 4 | 71 | 45 | 9 | 10 | 0 |
+| last720d | 2024-12-16 | 5 | 94 | 49 | 21 | 16 | 233 |
 
 ## Release assets
 
@@ -92,7 +92,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **145** distros on [repology.org](https://repology.org/project/hyperfine). **44** are ✅ on the latest upstream release, **89** are ⚠️ on an older version.
+Reported by **150** distros on [repology.org](https://repology.org/project/hyperfine). **49** are ✅ on the latest upstream release, **89** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -117,4 +117,4 @@ Install metadata for hyperfine lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:24:40Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:05:51Z._
