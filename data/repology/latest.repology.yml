@@ -1,18 +1,17 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: rust-hyperfine
-  binnames:
-    - hyperfine
-    - hyperfine-scripts
-  visiblename: rust-hyperfine
+- repo: gentoo
+  srcname: app-benchmarks/hyperfine
+  visiblename: app-benchmarks/hyperfine
   version: 2.0.0
-  origversion: 2.0.0-3
+  origversion: null
   status: newest
+  summary: A command-line benchmarking tool
   maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - sylvestre@debian.org
+    - holger@applied-asynchrony.com
+    - proxy-maint@gentoo.org
+  licenses:
+    - '|| ( Apache-2.0 MIT ) Apache-2.0 BSD MIT MPL-2.0 Unicode-3.0'
   categories:
-    - misc
+    - app-benchmarks
 - repo: aerynos
   srcname: hyperfine
   visiblename: hyperfine
@@ -36,18 +35,6 @@
     - jakub@jirutka.cz
   licenses:
     - Apache-2.0 AND MIT
-- repo: deepin_25
-  subrepo: main
-  srcname: rust-hyperfine
-  binnames:
-    - hyperfine
-  visiblename: rust-hyperfine
-  version: 1.18.0
-  origversion: 1.18.0-2
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - sylvestre@debian.org
 - repo: alpine_3_18
   subrepo: community
   srcname: hyperfine
@@ -252,405 +239,6 @@
   origversion: 1.18.0-r0
   status: outdated
   summary: Bash completions for hyperfine
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-doc
-  visiblename: hyperfine-doc
-  version: 1.18.0
-  origversion: 1.18.0-r0
-  status: outdated
-  summary: Command-line benchmarking tool (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-fish-completion
-  visiblename: hyperfine-fish-completion
-  version: 1.18.0
-  origversion: 1.18.0-r0
-  status: outdated
-  summary: Fish completions for hyperfine
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-zsh-completion
-  visiblename: hyperfine-zsh-completion
-  version: 1.18.0
-  origversion: 1.18.0-r0
-  status: outdated
-  summary: Zsh completions for hyperfine
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: aur
-  srcname: hyperfine-git
-  binname: hyperfine-git
-  visiblename: hyperfine-git
-  version: 1.20.0.r1.g327d5f4
-  origversion: 1.20.0.r1.g327d5f4-1
-  status: rolling
-  summary: A command-line benchmarking tool
-  maintainers:
-    - chocobo1@aur
-  licenses:
-    - Apache-2.0
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine
-  visiblename: hyperfine
-  version: 1.19.0
-  origversion: 1.19.0-r0
-  status: outdated
-  summary: Command-line benchmarking tool
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-bash-completion
-  visiblename: hyperfine-bash-completion
-  version: 1.19.0
-  origversion: 1.19.0-r0
-  status: outdated
-  summary: Bash completions for hyperfine
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-doc
-  visiblename: hyperfine-doc
-  version: 1.19.0
-  origversion: 1.19.0-r0
-  status: outdated
-  summary: Command-line benchmarking tool (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-fish-completion
-  visiblename: hyperfine-fish-completion
-  version: 1.19.0
-  origversion: 1.19.0-r0
-  status: outdated
-  summary: Fish completions for hyperfine
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-zsh-completion
-  visiblename: hyperfine-zsh-completion
-  version: 1.19.0
-  origversion: 1.19.0-r0
-  status: outdated
-  summary: Zsh completions for hyperfine
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine
-  visiblename: hyperfine
-  version: 1.20.0
-  origversion: 1.20.0-r0
-  status: outdated
-  summary: Command-line benchmarking tool
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-bash-completion
-  visiblename: hyperfine-bash-completion
-  version: 1.20.0
-  origversion: 1.20.0-r0
-  status: outdated
-  summary: Bash completions for hyperfine
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-doc
-  visiblename: hyperfine-doc
-  version: 1.20.0
-  origversion: 1.20.0-r0
-  status: outdated
-  summary: Command-line benchmarking tool (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-fish-completion
-  visiblename: hyperfine-fish-completion
-  version: 1.20.0
-  origversion: 1.20.0-r0
-  status: outdated
-  summary: Fish completions for hyperfine
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: artix
-  subrepo: galaxy
-  srcname: hyperfine
-  binname: hyperfine
-  visiblename: hyperfine
-  version: 2.0.0
-  origversion: 2.0.0-1
-  status: newest
-  summary: A command-line benchmarking tool
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-zsh-completion
-  visiblename: hyperfine-zsh-completion
-  version: 1.20.0
-  origversion: 1.20.0-r0
-  status: outdated
-  summary: Zsh completions for hyperfine
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine
-  visiblename: hyperfine
-  version: 1.20.0
-  origversion: 1.20.0-r0
-  status: outdated
-  summary: Command-line benchmarking tool
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-bash-completion
-  visiblename: hyperfine-bash-completion
-  version: 1.20.0
-  origversion: 1.20.0-r0
-  status: outdated
-  summary: Bash completions for hyperfine
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-doc
-  visiblename: hyperfine-doc
-  version: 1.20.0
-  origversion: 1.20.0-r0
-  status: outdated
-  summary: Command-line benchmarking tool (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-fish-completion
-  visiblename: hyperfine-fish-completion
-  version: 1.20.0
-  origversion: 1.20.0-r0
-  status: outdated
-  summary: Fish completions for hyperfine
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-zsh-completion
-  visiblename: hyperfine-zsh-completion
-  version: 1.20.0
-  origversion: 1.20.0-r0
-  status: outdated
-  summary: Zsh completions for hyperfine
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine
-  visiblename: hyperfine
-  version: 2.0.0
-  origversion: 2.0.0-r1
-  status: newest
-  summary: Command-line benchmarking tool
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-bash-completion
-  visiblename: hyperfine-bash-completion
-  version: 2.0.0
-  origversion: 2.0.0-r1
-  status: newest
-  summary: Bash completions for hyperfine
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-doc
-  visiblename: hyperfine-doc
-  version: 2.0.0
-  origversion: 2.0.0-r1
-  status: newest
-  summary: Command-line benchmarking tool (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: chimera
-  subrepo: user
-  srcname: hyperfine
-  binname: hyperfine
-  visiblename: hyperfine
-  version: 2.0.0
-  origversion: 2.0.0-r0
-  status: newest
-  summary: Command-line benchmarking tool
-  licenses:
-    - MIT OR Apache-2.0
-- repo: alpine_3_25
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-fish-completion
-  visiblename: hyperfine-fish-completion
-  version: 2.0.0
-  origversion: 2.0.0-r1
-  status: newest
-  summary: Fish completions for hyperfine
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-zsh-completion
-  visiblename: hyperfine-zsh-completion
-  version: 2.0.0
-  origversion: 2.0.0-r1
-  status: newest
-  summary: Zsh completions for hyperfine
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine
-  visiblename: hyperfine
-  version: 2.0.0
-  origversion: 2.0.0-r1
-  status: newest
-  summary: Command-line benchmarking tool
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-bash-completion
-  visiblename: hyperfine-bash-completion
-  version: 2.0.0
-  origversion: 2.0.0-r1
-  status: newest
-  summary: Bash completions for hyperfine
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-doc
-  visiblename: hyperfine-doc
-  version: 2.0.0
-  origversion: 2.0.0-r1
-  status: newest
-  summary: Command-line benchmarking tool (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-fish-completion
-  visiblename: hyperfine-fish-completion
-  version: 2.0.0
-  origversion: 2.0.0-r1
-  status: newest
-  summary: Fish completions for hyperfine
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 AND MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: hyperfine
-  binname: hyperfine-zsh-completion
-  visiblename: hyperfine-zsh-completion
-  version: 2.0.0
-  origversion: 2.0.0-r1
-  status: newest
-  summary: Zsh completions for hyperfine
   maintainers:
     - jakub@jirutka.cz
   licenses:
@@ -670,6 +258,123 @@
     - Apache-2.0
   categories:
     - Development/Tools
+- repo: alpine_3_21
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-doc
+  visiblename: hyperfine-doc
+  version: 1.18.0
+  origversion: 1.18.0-r0
+  status: outdated
+  summary: Command-line benchmarking tool (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-fish-completion
+  visiblename: hyperfine-fish-completion
+  version: 1.18.0
+  origversion: 1.18.0-r0
+  status: outdated
+  summary: Fish completions for hyperfine
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-zsh-completion
+  visiblename: hyperfine-zsh-completion
+  version: 1.18.0
+  origversion: 1.18.0-r0
+  status: outdated
+  summary: Zsh completions for hyperfine
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine
+  visiblename: hyperfine
+  version: 1.19.0
+  origversion: 1.19.0-r0
+  status: outdated
+  summary: Command-line benchmarking tool
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-bash-completion
+  visiblename: hyperfine-bash-completion
+  version: 1.19.0
+  origversion: 1.19.0-r0
+  status: outdated
+  summary: Bash completions for hyperfine
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-doc
+  visiblename: hyperfine-doc
+  version: 1.19.0
+  origversion: 1.19.0-r0
+  status: outdated
+  summary: Command-line benchmarking tool (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-fish-completion
+  visiblename: hyperfine-fish-completion
+  version: 1.19.0
+  origversion: 1.19.0-r0
+  status: outdated
+  summary: Fish completions for hyperfine
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-zsh-completion
+  visiblename: hyperfine-zsh-completion
+  version: 1.19.0
+  origversion: 1.19.0-r0
+  status: outdated
+  summary: Zsh completions for hyperfine
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine
+  visiblename: hyperfine
+  version: 1.20.0
+  origversion: 1.20.0-r0
+  status: outdated
+  summary: Command-line benchmarking tool
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
 - repo: altsisyphus
   srcname: hyperfine
   binnames:
@@ -685,6 +390,123 @@
     - Apache-2.0
   categories:
     - Development/Tools
+- repo: alpine_3_23
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-bash-completion
+  visiblename: hyperfine-bash-completion
+  version: 1.20.0
+  origversion: 1.20.0-r0
+  status: outdated
+  summary: Bash completions for hyperfine
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-doc
+  visiblename: hyperfine-doc
+  version: 1.20.0
+  origversion: 1.20.0-r0
+  status: outdated
+  summary: Command-line benchmarking tool (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-fish-completion
+  visiblename: hyperfine-fish-completion
+  version: 1.20.0
+  origversion: 1.20.0-r0
+  status: outdated
+  summary: Fish completions for hyperfine
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-zsh-completion
+  visiblename: hyperfine-zsh-completion
+  version: 1.20.0
+  origversion: 1.20.0-r0
+  status: outdated
+  summary: Zsh completions for hyperfine
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine
+  visiblename: hyperfine
+  version: 1.20.0
+  origversion: 1.20.0-r0
+  status: outdated
+  summary: Command-line benchmarking tool
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-bash-completion
+  visiblename: hyperfine-bash-completion
+  version: 1.20.0
+  origversion: 1.20.0-r0
+  status: outdated
+  summary: Bash completions for hyperfine
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-doc
+  visiblename: hyperfine-doc
+  version: 1.20.0
+  origversion: 1.20.0-r0
+  status: outdated
+  summary: Command-line benchmarking tool (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-fish-completion
+  visiblename: hyperfine-fish-completion
+  version: 1.20.0
+  origversion: 1.20.0-r0
+  status: outdated
+  summary: Fish completions for hyperfine
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-zsh-completion
+  visiblename: hyperfine-zsh-completion
+  version: 1.20.0
+  origversion: 1.20.0-r0
+  status: outdated
+  summary: Zsh completions for hyperfine
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
 - repo: aosc
   srcname: app-devel/hyperfine
   binname: hyperfine
@@ -697,6 +519,136 @@
     - fallback-mnt-aosc@repology
   categories:
     - utils
+- repo: alpine_3_25
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine
+  visiblename: hyperfine
+  version: 2.0.0
+  origversion: 2.0.0-r1
+  status: newest
+  summary: Command-line benchmarking tool
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-bash-completion
+  visiblename: hyperfine-bash-completion
+  version: 2.0.0
+  origversion: 2.0.0-r1
+  status: newest
+  summary: Bash completions for hyperfine
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-doc
+  visiblename: hyperfine-doc
+  version: 2.0.0
+  origversion: 2.0.0-r1
+  status: newest
+  summary: Command-line benchmarking tool (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-fish-completion
+  visiblename: hyperfine-fish-completion
+  version: 2.0.0
+  origversion: 2.0.0-r1
+  status: newest
+  summary: Fish completions for hyperfine
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-zsh-completion
+  visiblename: hyperfine-zsh-completion
+  version: 2.0.0
+  origversion: 2.0.0-r1
+  status: newest
+  summary: Zsh completions for hyperfine
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine
+  visiblename: hyperfine
+  version: 2.0.0
+  origversion: 2.0.0-r1
+  status: newest
+  summary: Command-line benchmarking tool
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-bash-completion
+  visiblename: hyperfine-bash-completion
+  version: 2.0.0
+  origversion: 2.0.0-r1
+  status: newest
+  summary: Bash completions for hyperfine
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-doc
+  visiblename: hyperfine-doc
+  version: 2.0.0
+  origversion: 2.0.0-r1
+  status: newest
+  summary: Command-line benchmarking tool (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-fish-completion
+  visiblename: hyperfine-fish-completion
+  version: 2.0.0
+  origversion: 2.0.0-r1
+  status: newest
+  summary: Fish completions for hyperfine
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: hyperfine
+  binname: hyperfine-zsh-completion
+  visiblename: hyperfine-zsh-completion
+  version: 2.0.0
+  origversion: 2.0.0-r1
+  status: newest
+  summary: Zsh completions for hyperfine
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 AND MIT
 - repo: arch
   subrepo: extra
   srcname: hyperfine
@@ -708,6 +660,41 @@
   summary: A command-line benchmarking tool
   licenses:
     - Apache-2.0 OR MIT
+- repo: aur
+  srcname: hyperfine-git
+  binname: hyperfine-git
+  visiblename: hyperfine-git
+  version: 1.20.0.r1.g327d5f4
+  origversion: 1.20.0.r1.g327d5f4-1
+  status: rolling
+  summary: A command-line benchmarking tool
+  maintainers:
+    - chocobo1@aur
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: artix
+  subrepo: galaxy
+  srcname: hyperfine
+  binname: hyperfine
+  visiblename: hyperfine
+  version: 2.0.0
+  origversion: 2.0.0-1
+  status: newest
+  summary: A command-line benchmarking tool
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: chimera
+  subrepo: user
+  srcname: hyperfine
+  binname: hyperfine
+  visiblename: hyperfine
+  version: 2.0.0
+  origversion: 2.0.0-r0
+  status: newest
+  summary: Command-line benchmarking tool
+  licenses:
+    - MIT OR Apache-2.0
 - repo: chimera
   subrepo: user
   srcname: hyperfine
@@ -773,9 +760,9 @@
 - repo: chromebrew
   srcname: hyperfine
   visiblename: hyperfine
-  version: 1.20.0
+  version: 2.0.0
   origversion: null
-  status: outdated
+  status: newest
   summary: A command-line benchmarking tool
   licenses:
     - Apache-2.0, MIT
@@ -858,6 +845,33 @@
   version: 1.18.0
   origversion: 1.18.0-2
   status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - sylvestre@debian.org
+  categories:
+    - misc
+- repo: deepin_25
+  subrepo: main
+  srcname: rust-hyperfine
+  binnames:
+    - hyperfine
+  visiblename: rust-hyperfine
+  version: 1.18.0
+  origversion: 1.18.0-2
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - sylvestre@debian.org
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: rust-hyperfine
+  binnames:
+    - hyperfine
+    - hyperfine-scripts
+  visiblename: rust-hyperfine
+  version: 2.0.0
+  origversion: 2.0.0-3
+  status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
     - sylvestre@debian.org
@@ -1013,20 +1027,6 @@
     - MIT OR Apache-2.0
   categories:
     - Unspecified
-- repo: liguros_develop
-  srcname: app-benchmarks/hyperfine
-  visiblename: app-benchmarks/hyperfine
-  version: 1.20.0
-  origversion: null
-  status: legacy
-  summary: A command-line benchmarking tool
-  maintainers:
-    - holger@applied-asynchrony.com
-    - proxy-maint@gentoo.org
-  licenses:
-    - '|| ( Apache-2.0 MIT ) Apache-2.0 BSD-2 BSD ISC MIT MPL-2.0 Unicode-3.0'
-  categories:
-    - app-benchmarks
 - repo: fedora_43
   subrepo: release
   srcname: rust-hyperfine
@@ -1103,6 +1103,29 @@
     - bofh@freebsd.org
   categories:
     - benchmarks
+- repo: msys2_ucrt64
+  srcname: mingw-w64-hyperfine
+  binname: mingw-w64-ucrt-x86_64-hyperfine
+  visiblename: mingw-w64-ucrt-x86_64-hyperfine
+  version: 2.0.0
+  origversion: 2.0.0-1
+  status: newest
+  summary: A command-line benchmarking tool (mingw-w64)
+  licenses:
+    - spdx:MIT OR Apache-2.0
+- repo: nix_stable_24_05
+  srcname: hyperfine
+  visiblename: hyperfine
+  version: 1.18.0
+  origversion: null
+  status: outdated
+  summary: Command-line benchmarking tool
+  maintainers:
+    - figsoda@pm.me
+    - aseipp@pobox.com
+  licenses:
+    - Apache-2.0
+    - MIT
 - repo: gentoo
   srcname: app-benchmarks/hyperfine
   visiblename: app-benchmarks/hyperfine
@@ -1123,53 +1146,6 @@
   version: 1.21.0
   origversion: null
   status: legacy
-  summary: A command-line benchmarking tool
-  maintainers:
-    - holger@applied-asynchrony.com
-    - proxy-maint@gentoo.org
-  licenses:
-    - '|| ( Apache-2.0 MIT ) Apache-2.0 BSD MIT MPL-2.0 Unicode-3.0'
-  categories:
-    - app-benchmarks
-- repo: openmandriva_rolling
-  subrepo: main/release
-  srcname: rust-hyperfine
-  binnames:
-    - hyperfine
-    - rust-hyperfine-debuginfo
-    - rust-hyperfine-debugsource
-  visiblename: rust-hyperfine
-  version: 1.9.0
-  origversion: 1.9.0-2
-  status: outdated
-  summary: Command-line benchmarking tool
-  maintainers:
-    - bero@lindev.ch
-  licenses:
-    - MIT or ASL 2.0
-  categories:
-    - Unspecified
-- repo: solus
-  srcname: hyperfine
-  binname: hyperfine-dbginfo
-  visiblename: hyperfine-dbginfo
-  version: 2.0.0
-  origversion: null
-  status: newest
-  summary: Debug symbols for hyperfine
-  maintainers:
-    - josephriches@gmail.com
-  licenses:
-    - Apache-2.0
-    - MIT
-  categories:
-    - debug
-- repo: gentoo
-  srcname: app-benchmarks/hyperfine
-  visiblename: app-benchmarks/hyperfine
-  version: 2.0.0
-  origversion: null
-  status: newest
   summary: A command-line benchmarking tool
   maintainers:
     - holger@applied-asynchrony.com
@@ -1233,6 +1209,59 @@
     - fallback-mnt-liguros@repology
   licenses:
     - '|| ( Apache-2.0 MIT ) Apache-2.0 BSD-2 BSD ISC MIT MPL-2.0 Unicode-DFS-2016'
+  categories:
+    - app-benchmarks
+- repo: nix_stable_24_11
+  srcname: hyperfine
+  visiblename: hyperfine
+  version: 1.19.0
+  origversion: null
+  status: outdated
+  summary: Command-line benchmarking tool
+  maintainers:
+    - figsoda@pm.me
+    - aseipp@pobox.com
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: nix_stable_25_05
+  srcname: hyperfine
+  visiblename: hyperfine
+  version: 1.19.0
+  origversion: null
+  status: outdated
+  summary: Command-line benchmarking tool
+  maintainers:
+    - figsoda@pm.me
+    - aseipp@pobox.com
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: nix_stable_25_11
+  srcname: hyperfine
+  visiblename: hyperfine
+  version: 1.20.0
+  origversion: null
+  status: outdated
+  summary: Command-line benchmarking tool
+  maintainers:
+    - nix@mdaniels.me
+    - aseipp@pobox.com
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: liguros_develop
+  srcname: app-benchmarks/hyperfine
+  visiblename: app-benchmarks/hyperfine
+  version: 1.20.0
+  origversion: null
+  status: legacy
+  summary: A command-line benchmarking tool
+  maintainers:
+    - holger@applied-asynchrony.com
+    - proxy-maint@gentoo.org
+  licenses:
+    - '|| ( Apache-2.0 MIT ) Apache-2.0 BSD-2 BSD ISC MIT MPL-2.0 Unicode-3.0'
   categories:
     - app-benchmarks
 - repo: liguros_develop
@@ -1345,68 +1374,6 @@
   summary: A command-line benchmarking tool (mingw-w64)
   licenses:
     - spdx:MIT OR Apache-2.0
-- repo: msys2_ucrt64
-  srcname: mingw-w64-hyperfine
-  binname: mingw-w64-ucrt-x86_64-hyperfine
-  visiblename: mingw-w64-ucrt-x86_64-hyperfine
-  version: 2.0.0
-  origversion: 2.0.0-1
-  status: newest
-  summary: A command-line benchmarking tool (mingw-w64)
-  licenses:
-    - spdx:MIT OR Apache-2.0
-- repo: nix_stable_24_05
-  srcname: hyperfine
-  visiblename: hyperfine
-  version: 1.18.0
-  origversion: null
-  status: outdated
-  summary: Command-line benchmarking tool
-  maintainers:
-    - figsoda@pm.me
-    - aseipp@pobox.com
-  licenses:
-    - Apache-2.0
-    - MIT
-- repo: nix_stable_24_11
-  srcname: hyperfine
-  visiblename: hyperfine
-  version: 1.19.0
-  origversion: null
-  status: outdated
-  summary: Command-line benchmarking tool
-  maintainers:
-    - figsoda@pm.me
-    - aseipp@pobox.com
-  licenses:
-    - Apache-2.0
-    - MIT
-- repo: nix_stable_25_05
-  srcname: hyperfine
-  visiblename: hyperfine
-  version: 1.19.0
-  origversion: null
-  status: outdated
-  summary: Command-line benchmarking tool
-  maintainers:
-    - figsoda@pm.me
-    - aseipp@pobox.com
-  licenses:
-    - Apache-2.0
-    - MIT
-- repo: nix_stable_25_11
-  srcname: hyperfine
-  visiblename: hyperfine
-  version: 1.20.0
-  origversion: null
-  status: outdated
-  summary: Command-line benchmarking tool
-  maintainers:
-    - nix@mdaniels.me
-    - aseipp@pobox.com
-  licenses:
-    - Apache-2.0
-    - MIT
 - repo: nix_stable_26_05
   srcname: hyperfine
   visiblename: hyperfine
@@ -1470,17 +1437,24 @@
     - MIT or ASL 2.0
   categories:
     - Unspecified
-- repo: stalix
-  srcname: bin/hyper/fine
-  binname: bin/hyper/fine
-  visiblename: bin/hyper/fine
-  version: 2.0.0
-  origversion: null
-  status: newest
+- repo: openmandriva_rolling
+  subrepo: main/release
+  srcname: rust-hyperfine
+  binnames:
+    - hyperfine
+    - rust-hyperfine-debuginfo
+    - rust-hyperfine-debugsource
+  visiblename: rust-hyperfine
+  version: 1.9.0
+  origversion: 1.9.0-2
+  status: outdated
+  summary: Command-line benchmarking tool
   maintainers:
-    - anton@samokhvalov.xyz
+    - bero@lindev.ch
+  licenses:
+    - MIT or ASL 2.0
   categories:
-    - bin
+    - Unspecified
 - repo: openmandriva_cooker
   subrepo: main/release
   srcname: rust-hyperfine
@@ -1553,7 +1527,7 @@
   maintainers:
     - wiz28@pm.me
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: rust-hyperfine
   binnames:
     - hyperfine
@@ -1567,7 +1541,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: rust-hyperfine
   binnames:
     - hyperfine
@@ -1744,6 +1718,21 @@
     - MIT
   categories:
     - system.utils
+- repo: solus
+  srcname: hyperfine
+  binname: hyperfine-dbginfo
+  visiblename: hyperfine-dbginfo
+  version: 2.0.0
+  origversion: null
+  status: newest
+  summary: Debug symbols for hyperfine
+  maintainers:
+    - josephriches@gmail.com
+  licenses:
+    - Apache-2.0
+    - MIT
+  categories:
+    - debug
 - repo: spack
   srcname: hyperfine
   visiblename: hyperfine
@@ -1754,6 +1743,17 @@
     - michaelkuhn@spack
   licenses:
     - Apache-2.0 AND MIT
+- repo: stalix
+  srcname: bin/hyper/fine
+  binname: bin/hyper/fine
+  visiblename: bin/hyper/fine
+  version: 2.0.0
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: stalix_dev
   srcname: bin/hyper/fine
   binname: bin/hyper/fine
@@ -1789,20 +1789,6 @@
   maintainers:
     - termux@github
 - repo: ubuntu_22_04
-  subrepo: jammy-updates/universe
-  srcname: rust-hyperfine
-  binnames:
-    - hyperfine
-  visiblename: rust-hyperfine
-  version: 1.12.0
-  origversion: 1.12.0-3ubuntu0.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - sylvestre@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_22_04
   subrepo: jammy/universe
   srcname: rust-hyperfine
   binnames:
@@ -1813,6 +1799,20 @@
   status: outdated
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
+    - sylvestre@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_22_04
+  subrepo: jammy-updates/universe
+  srcname: rust-hyperfine
+  binnames:
+    - hyperfine
+  visiblename: rust-hyperfine
+  version: 1.12.0
+  origversion: 1.12.0-3ubuntu0.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
     - sylvestre@debian.org
   categories:
     - universe/misc
