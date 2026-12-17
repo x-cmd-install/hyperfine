@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 29,500 · **Forks**: 662 · **Open issues**: 291 · **Contributors**: 124
+- **Stars**: 29,504 · **Forks**: 663 · **Open issues**: 291 · **Contributors**: 124
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 543 · **Open PRs**: 58 · **Closed issues**: 251 · **Open issues**: 40 · **Commits**: 1213
+- **Releases**: 30 · **Merged PRs**: 543 · **Open PRs**: 59 · **Closed issues**: 251 · **Open issues**: 40 · **Commits**: 1213
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 17 | 1 | 2 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 33 | 2 | 4 | 0 |
-| 90d | 2026-09-17 | 4 | 62 | 45 | 4 | 6 | 142 |
-| last180d | 2026-06-19 | 4 | 66 | 51 | 5 | 7 | 144 |
-| 360d | 2025-12-21 | 4 | 71 | 53 | 8 | 11 | 152 |
-| last720d | 2024-12-26 | 5 | 94 | 57 | 19 | 17 | 233 |
+| 30d | 2026-11-17 | 0 | 0 | 17 | 1 | 2 | 0 |
+| last60d | 2026-10-18 | 0 | 0 | 33 | 2 | 4 | 0 |
+| 90d | 2026-09-18 | 4 | 62 | 46 | 4 | 6 | 142 |
+| last180d | 2026-06-20 | 4 | 66 | 52 | 5 | 7 | 144 |
+| 360d | 2025-12-22 | 4 | 71 | 54 | 8 | 11 | 152 |
+| last720d | 2024-12-27 | 5 | 94 | 58 | 19 | 17 | 233 |
 
 ## Release assets
 
@@ -90,6 +90,24 @@ Lowest-scoring checks:
 | [hyperfine_2.0.0_armhf.deb](https://github.com/sharkdp/hyperfine/releases/download/v2.0.0/hyperfine_2.0.0_armhf.deb) | 555.6 KiB | `runtime/deb/armhf` |
 | [hyperfine_2.0.0_i686.deb](https://github.com/sharkdp/hyperfine/releases/download/v2.0.0/hyperfine_2.0.0_i686.deb) | 604.5 KiB | `other` |
 
+## Distribution status
+
+Reported by **150** distros on [repology.org](https://repology.org/project/hyperfine). **50** are ✅ on the latest upstream release, **88** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.0.0` | ✅ latest |
+| Debian 13 | `1.19.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.19.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.18.0` | ⚠️ outdated |
+| Arch | `2.0.0` | ✅ latest |
+| Homebrew | `2.0.0` | ✅ latest |
+| Fedora rawhide | `1.20.0` | ⚠️ outdated |
+| Nix unstable | `2.0.0` | ✅ latest |
+| Void | `1.20.0` | ⚠️ outdated |
+| Alpine edge | `2.0.0` | ✅ latest |
+| openSUSE Tumbleweed | `2.0.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for hyperfine lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `hyperfine` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -99,4 +117,4 @@ Install metadata for hyperfine lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:14:56Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:06:07Z._
