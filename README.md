@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 29,550 · **Forks**: 608 · **Open issues**: 291 · **Contributors**: 124
+- **Stars**: 29,554 · **Forks**: 609 · **Open issues**: 292 · **Contributors**: 124
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 543 · **Open PRs**: 67 · **Closed issues**: 251 · **Open issues**: 40 · **Commits**: 1213
+- **Releases**: 30 · **Merged PRs**: 543 · **Open PRs**: 69 · **Closed issues**: 251 · **Open issues**: 41 · **Commits**: 1213
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 22 | 1 | 1 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 39 | 2 | 4 | 0 |
-| 90d | 2026-09-25 | 4 | 61 | 53 | 4 | 5 | 142 |
-| last180d | 2026-06-27 | 4 | 66 | 60 | 5 | 7 | 144 |
-| 360d | 2025-12-29 | 4 | 71 | 62 | 8 | 11 | 152 |
-| last720d | 2025-01-03 | 5 | 90 | 66 | 17 | 17 | 225 |
+| 30d | 2026-11-25 | 0 | 0 | 24 | 1 | 2 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 39 | 2 | 5 | 0 |
+| 90d | 2026-09-26 | 4 | 61 | 55 | 4 | 6 | 142 |
+| last180d | 2026-06-28 | 4 | 66 | 62 | 5 | 8 | 144 |
+| 360d | 2025-12-30 | 4 | 71 | 64 | 8 | 12 | 152 |
+| last720d | 2025-01-04 | 5 | 90 | 68 | 17 | 18 | 225 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for hyperfine lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:35:59Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:43:41Z._
